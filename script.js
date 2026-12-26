@@ -1,3 +1,4 @@
+//C01
 const products=[
     {id:"P1",name:"Lamp",priceCents:900},
     {id:"P2",name:"Table Lamp",priceCents: 900},
